@@ -84,7 +84,7 @@ int main(int argc, char *argv[]) {
     QGuiApplication app(argc, argv);
     app.setApplicationName("nudge-osd");
     app.setDesktopFileName("nudge-osd");
-    app.setApplicationVersion("0.1.0");
+    app.setApplicationVersion("0.0.9");
 
     QCommandLineParser parser;
     parser.setApplicationDescription("NudgeOSD - On-screen display notifications");
