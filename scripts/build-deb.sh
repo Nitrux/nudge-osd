@@ -24,7 +24,8 @@ cd "$BUILD_WORK_DIR"
 
 DEB_ARCH="$(dpkg --print-architecture)"
 DEB_HOST_MULTIARCH="$(dpkg-architecture -qDEB_HOST_MULTIARCH)"
-# MauiKit software MUST be built with CMake and ECM; NEVER use Meson.
+#--  MauiKit software must be built with CMake and ECM; never use Meson.
+
 CMAKE_ARGS=(
     -DCMAKE_INSTALL_PREFIX=/usr
     -DKDE_INSTALL_LIBDIR="lib/$DEB_HOST_MULTIARCH"
